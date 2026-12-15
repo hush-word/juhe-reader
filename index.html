@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
+<title>聚合阅读</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="mast-top">
+    <span id="dateTop">—</span>
+    <span id="issueTop">今日第 — 期</span>
+  </div>
+  <div class="mast-mid">
+    <h1 class="mast-title">聚合阅读</h1>
+    <span class="mast-sub">JUHE YUEDU · 十二信源</span>
+    <div class="mast-actions">
+      <input class="search-box" id="q" placeholder="搜索标题、来源" autocomplete="off">
+      <button class="icon-btn" id="btnTheme" title="切换主题">◐</button>
+      <button class="icon-btn" id="btnRefresh" title="刷新">⟳</button>
+    </div>
+  </div>
+  <div class="mast-rules"></div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <main class="content" id="content">
+    <div class="loading">读取中…</div>
+  </main>
+</div>
+
+<footer class="foot">
+  <span id="footLeft">—</span>
+  <span>JUHE YUEDU</span>
+</footer>
+
+<nav class="mobile-tabbar" id="tabbar">
+  <a class="tab" data-route="jingxuan"><i></i>精选</a>
+  <a class="tab" data-route="rebang"><i></i>热榜</a>
+  <a class="tab" data-route="follow"><i></i>Follow</a>
+  <a class="tab" data-route="quanbu"><i></i>全部</a>
+</nav>
+
+<script src="./app.js"></script>
+</body>
+</html>
